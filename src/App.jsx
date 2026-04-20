@@ -81,6 +81,7 @@ function App() {
 
         const routesArray = Object.values(routesData);
         setRoutes(routesArray);
+        // console.log(data);
         if (!selectedRoute) {
           setSelectedRoute(routesArray[0]);
         } else {
